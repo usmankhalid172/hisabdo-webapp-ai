@@ -1,0 +1,65 @@
+{
+  "name": "xictek-contact-locations-hybrid-v1",
+  "scope": {
+    "allowed_host": "www.xicteksystems.com",
+    "allowed_paths": ["/contact"],
+    "categories": ["contact", "form", "location", "support", "project"]
+  },
+  "retrieval": {
+    "top_k": 3,
+    "normalize_query": true,
+    "query_synonyms": {
+      "reach": ["contact", "get", "touch"],
+      "email": ["contact", "channel"],
+      "send": ["contact", "inquiry"],
+      "product": ["idea"],
+      "phone": ["telephone", "call", "contact"],
+      "address": ["office", "location", "street"],
+      "located": ["location", "office", "address"],
+      "where": ["location", "office", "address"],
+      "city": ["location", "address"],
+      "hours": ["opening", "office", "support"],
+      "timings": ["opening", "office", "hours"],
+      "form": ["contact", "inquiry"],
+      "fields": ["form", "labels", "required"],
+      "submit": ["submission", "confirmation", "form"],
+      "support": ["maintenance", "help"],
+      "response": ["support", "reply", "time"],
+      "quote": ["estimate", "project"],
+      "estimate": ["quote", "project", "consultation"],
+      "build": ["development", "project"],
+      "timeline": ["duration", "weeks", "months"]
+    },
+    "metadata_filter": {
+      "enabled": true,
+      "query_category_rules": {
+        "location": ["address", "located", "where", "office", "city", "country", "map", "visit", "hours", "timings", "phone", "telephone", "call"],
+        "form": ["form", "field", "fields", "label", "required", "optional", "submit", "submission", "confirmation"],
+        "support": ["support", "maintenance", "response", "sla", "emergency", "after launch"],
+        "project": ["timeline", "duration", "long", "weeks", "months", "process", "startup", "startups", "sme"],
+        "contact": ["contact", "reach", "email", "consultation", "inquiry", "inquiries", "send", "quote", "estimate", "product idea", "get in touch"]
+      },
+      "fallback_to_unfiltered_if_empty": true
+    },
+    "hybrid_weights": {
+      "tfidf_cosine": 0.55,
+      "bm25": 0.45
+    },
+    "bm25": {
+      "k1": 1.2,
+      "b": 0.75
+    },
+    "tie_breaker": "document_id_ascending"
+  },
+  "answering": {
+    "require_verified_source": true,
+    "expose_source_url": true,
+    "do_not_infer_missing_contact_details": true,
+    "unknown_detail_response": "I couldn't verify that detail on the official Contact page. Please contact XICTEK through https://www.xicteksystems.com/contact."
+  },
+  "evaluation": {
+    "dataset": "xictek_contact_locations_retrieval_corpus.json",
+    "metrics": ["recall_at_3", "precision_at_3", "mrr_at_3", "ndcg_at_3"],
+    "baseline": "TF-IDF cosine lexical similarity, raw query, no metadata filtering"
+  }
+}

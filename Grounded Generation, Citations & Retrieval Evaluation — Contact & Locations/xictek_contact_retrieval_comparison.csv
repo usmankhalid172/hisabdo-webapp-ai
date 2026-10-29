@@ -1,0 +1,61 @@
+﻿query_id,query,method,relevant_document_ids,top_k_document_ids,top_1_document_id,top_1_correct,recall_at_k,precision_at_k,mrr_at_k,ndcg_at_k
+Q01,How do I get in touch with XICTEK about a project?,baseline_similarity,contact_general,contact_general;project_faq;office_location,contact_general,True,1.0,0.3333333333333333,1.0,1.0
+Q01,How do I get in touch with XICTEK about a project?,query_normalized,contact_general,contact_general;project_faq;office_location,contact_general,True,1.0,0.3333333333333333,1.0,1.0
+Q01,How do I get in touch with XICTEK about a project?,metadata_filtered,contact_general,contact_general,contact_general,True,1.0,0.3333333333333333,1.0,1.0
+Q01,How do I get in touch with XICTEK about a project?,optimized_hybrid,contact_general,contact_general,contact_general,True,1.0,0.3333333333333333,1.0,1.0
+Q02,Where can I send my product idea?,baseline_similarity,contact_general,contact_general;contact_form;office_hours_phone,contact_general,True,1.0,0.3333333333333333,1.0,1.0
+Q02,Where can I send my product idea?,query_normalized,contact_general,contact_general;office_location;office_hours_phone,contact_general,True,1.0,0.3333333333333333,1.0,1.0
+Q02,Where can I send my product idea?,metadata_filtered,contact_general,contact_general,contact_general,True,1.0,0.3333333333333333,1.0,1.0
+Q02,Where can I send my product idea?,optimized_hybrid,contact_general,contact_general,contact_general,True,1.0,0.3333333333333333,1.0,1.0
+Q03,What is the contact form asking me to fill in?,baseline_similarity,contact_form,contact_form;contact_general;office_hours_phone,contact_form,True,1.0,0.3333333333333333,1.0,1.0
+Q03,What is the contact form asking me to fill in?,query_normalized,contact_form,contact_form;contact_general;office_hours_phone,contact_form,True,1.0,0.3333333333333333,1.0,1.0
+Q03,What is the contact form asking me to fill in?,metadata_filtered,contact_form,contact_form,contact_form,True,1.0,0.3333333333333333,1.0,1.0
+Q03,What is the contact form asking me to fill in?,optimized_hybrid,contact_form,contact_form,contact_form,True,1.0,0.3333333333333333,1.0,1.0
+Q04,Which fields are required on the inquiry form?,baseline_similarity,contact_form,contact_form;office_hours_phone;project_faq,contact_form,True,1.0,0.3333333333333333,1.0,1.0
+Q04,Which fields are required on the inquiry form?,query_normalized,contact_form,contact_form;office_hours_phone;contact_general,contact_form,True,1.0,0.3333333333333333,1.0,1.0
+Q04,Which fields are required on the inquiry form?,metadata_filtered,contact_form,contact_form,contact_form,True,1.0,0.3333333333333333,1.0,1.0
+Q04,Which fields are required on the inquiry form?,optimized_hybrid,contact_form,contact_form,contact_form,True,1.0,0.3333333333333333,1.0,1.0
+Q05,Does the contact page confirm my submission?,baseline_similarity,contact_form,contact_form;contact_general;office_hours_phone,contact_form,True,1.0,0.3333333333333333,1.0,1.0
+Q05,Does the contact page confirm my submission?,query_normalized,contact_form,contact_form;contact_general;office_hours_phone,contact_form,True,1.0,0.3333333333333333,1.0,1.0
+Q05,Does the contact page confirm my submission?,metadata_filtered,contact_form,contact_form,contact_form,True,1.0,0.3333333333333333,1.0,1.0
+Q05,Does the contact page confirm my submission?,optimized_hybrid,contact_form,contact_form,contact_form,True,1.0,0.3333333333333333,1.0,1.0
+Q06,Where is the XICTEK office located?,baseline_similarity,office_location,office_hours_phone;office_location;contact_form,office_hours_phone,False,1.0,0.3333333333333333,0.5,0.6309297535714575
+Q06,Where is the XICTEK office located?,query_normalized,office_location,office_location;office_hours_phone;contact_form,office_location,True,1.0,0.3333333333333333,1.0,1.0
+Q06,Where is the XICTEK office located?,metadata_filtered,office_location,office_hours_phone;office_location,office_hours_phone,False,1.0,0.3333333333333333,0.5,0.6309297535714575
+Q06,Where is the XICTEK office located?,optimized_hybrid,office_location,office_location;office_hours_phone,office_location,True,1.0,0.3333333333333333,1.0,1.0
+Q07,What is the company's street address and city?,baseline_similarity,office_location,office_location;contact_general;contact_form,office_location,True,1.0,0.3333333333333333,1.0,1.0
+Q07,What is the company's street address and city?,query_normalized,office_location,office_location;contact_general;contact_form,office_location,True,1.0,0.3333333333333333,1.0,1.0
+Q07,What is the company's street address and city?,metadata_filtered,office_location,office_location;office_hours_phone,office_location,True,1.0,0.3333333333333333,1.0,1.0
+Q07,What is the company's street address and city?,optimized_hybrid,office_location,office_location;office_hours_phone,office_location,True,1.0,0.3333333333333333,1.0,1.0
+Q08,What are the office opening hours?,baseline_similarity,office_hours_phone,office_hours_phone;office_location;post_launch_support,office_hours_phone,True,1.0,0.3333333333333333,1.0,1.0
+Q08,What are the office opening hours?,query_normalized,office_hours_phone,office_hours_phone;office_location;post_launch_support,office_hours_phone,True,1.0,0.3333333333333333,1.0,1.0
+Q08,What are the office opening hours?,metadata_filtered,office_hours_phone,office_hours_phone;office_location,office_hours_phone,True,1.0,0.3333333333333333,1.0,1.0
+Q08,What are the office opening hours?,optimized_hybrid,office_hours_phone,office_hours_phone;office_location,office_hours_phone,True,1.0,0.3333333333333333,1.0,1.0
+Q09,What phone number should I call?,baseline_similarity,office_hours_phone,office_hours_phone;contact_general;contact_form,office_hours_phone,True,1.0,0.3333333333333333,1.0,1.0
+Q09,What phone number should I call?,query_normalized,office_hours_phone,office_hours_phone;contact_general;contact_form,office_hours_phone,True,1.0,0.3333333333333333,1.0,1.0
+Q09,What phone number should I call?,metadata_filtered,office_hours_phone,office_hours_phone;office_location,office_hours_phone,True,1.0,0.3333333333333333,1.0,1.0
+Q09,What phone number should I call?,optimized_hybrid,office_hours_phone,office_hours_phone;office_location,office_hours_phone,True,1.0,0.3333333333333333,1.0,1.0
+Q10,Can I visit your office? Please share the map.,baseline_similarity,office_location,office_location;office_hours_phone;contact_form,office_location,True,1.0,0.3333333333333333,1.0,1.0
+Q10,Can I visit your office? Please share the map.,query_normalized,office_location,office_location;office_hours_phone;contact_form,office_location,True,1.0,0.3333333333333333,1.0,1.0
+Q10,Can I visit your office? Please share the map.,metadata_filtered,office_location,office_location;office_hours_phone,office_location,True,1.0,0.3333333333333333,1.0,1.0
+Q10,Can I visit your office? Please share the map.,optimized_hybrid,office_location,office_location;office_hours_phone,office_location,True,1.0,0.3333333333333333,1.0,1.0
+Q11,Do you provide support after launch?,baseline_similarity,post_launch_support,post_launch_support;office_location;contact_general,post_launch_support,True,1.0,0.3333333333333333,1.0,1.0
+Q11,Do you provide support after launch?,query_normalized,post_launch_support,post_launch_support;office_location;contact_general,post_launch_support,True,1.0,0.3333333333333333,1.0,1.0
+Q11,Do you provide support after launch?,metadata_filtered,post_launch_support,post_launch_support,post_launch_support,True,1.0,0.3333333333333333,1.0,1.0
+Q11,Do you provide support after launch?,optimized_hybrid,post_launch_support,post_launch_support,post_launch_support,True,1.0,0.3333333333333333,1.0,1.0
+Q12,What are your maintenance response times and support hours?,baseline_similarity,post_launch_support,post_launch_support;office_hours_phone;project_faq,post_launch_support,True,1.0,0.3333333333333333,1.0,1.0
+Q12,What are your maintenance response times and support hours?,query_normalized,post_launch_support,post_launch_support;office_hours_phone;contact_general,post_launch_support,True,1.0,0.3333333333333333,1.0,1.0
+Q12,What are your maintenance response times and support hours?,metadata_filtered,post_launch_support,post_launch_support,post_launch_support,True,1.0,0.3333333333333333,1.0,1.0
+Q12,What are your maintenance response times and support hours?,optimized_hybrid,post_launch_support,post_launch_support,post_launch_support,True,1.0,0.3333333333333333,1.0,1.0
+Q13,Can I get a quote or project estimate?,baseline_similarity,contact_general,contact_general;project_faq;office_location,contact_general,True,1.0,0.3333333333333333,1.0,1.0
+Q13,Can I get a quote or project estimate?,query_normalized,contact_general,contact_general;project_faq;office_location,contact_general,True,1.0,0.3333333333333333,1.0,1.0
+Q13,Can I get a quote or project estimate?,metadata_filtered,contact_general,contact_general,contact_general,True,1.0,0.3333333333333333,1.0,1.0
+Q13,Can I get a quote or project estimate?,optimized_hybrid,contact_general,contact_general,contact_general,True,1.0,0.3333333333333333,1.0,1.0
+Q14,How long could my web application take to build?,baseline_similarity,project_faq,project_faq;contact_general;office_hours_phone,project_faq,True,1.0,0.3333333333333333,1.0,1.0
+Q14,How long could my web application take to build?,query_normalized,project_faq,project_faq;contact_general;office_hours_phone,project_faq,True,1.0,0.3333333333333333,1.0,1.0
+Q14,How long could my web application take to build?,metadata_filtered,project_faq,project_faq,project_faq,True,1.0,0.3333333333333333,1.0,1.0
+Q14,How long could my web application take to build?,optimized_hybrid,project_faq,project_faq,project_faq,True,1.0,0.3333333333333333,1.0,1.0
+Q15,Do you work with startups and what is your process?,baseline_similarity,project_faq,project_faq;contact_form;contact_general,project_faq,True,1.0,0.3333333333333333,1.0,1.0
+Q15,Do you work with startups and what is your process?,query_normalized,project_faq,project_faq;contact_form;contact_general,project_faq,True,1.0,0.3333333333333333,1.0,1.0
+Q15,Do you work with startups and what is your process?,metadata_filtered,project_faq,project_faq,project_faq,True,1.0,0.3333333333333333,1.0,1.0
+Q15,Do you work with startups and what is your process?,optimized_hybrid,project_faq,project_faq,project_faq,True,1.0,0.3333333333333333,1.0,1.0

@@ -1,0 +1,1203 @@
+{
+  "generated_at": "2026-10-28T05:46:46.239160+00:00",
+  "source_note": "Curated from the publicly retrievable XICTEK Systems Contact page and the previously prepared contact/location cleanup blocks. These records are evaluation fixtures, not a production knowledge-base export.",
+  "config_name": "xictek-contact-locations-hybrid-v1",
+  "top_k": 3,
+  "query_count": 15,
+  "document_count": 6,
+  "queries": [
+    {
+      "id": "Q01",
+      "query": "How do I get in touch with XICTEK about a project?"
+    },
+    {
+      "id": "Q02",
+      "query": "Where can I send my product idea?"
+    },
+    {
+      "id": "Q03",
+      "query": "What is the contact form asking me to fill in?"
+    },
+    {
+      "id": "Q04",
+      "query": "Which fields are required on the inquiry form?"
+    },
+    {
+      "id": "Q05",
+      "query": "Does the contact page confirm my submission?"
+    },
+    {
+      "id": "Q06",
+      "query": "Where is the XICTEK office located?"
+    },
+    {
+      "id": "Q07",
+      "query": "What is the company's street address and city?"
+    },
+    {
+      "id": "Q08",
+      "query": "What are the office opening hours?"
+    },
+    {
+      "id": "Q09",
+      "query": "What phone number should I call?"
+    },
+    {
+      "id": "Q10",
+      "query": "Can I visit your office? Please share the map."
+    },
+    {
+      "id": "Q11",
+      "query": "Do you provide support after launch?"
+    },
+    {
+      "id": "Q12",
+      "query": "What are your maintenance response times and support hours?"
+    },
+    {
+      "id": "Q13",
+      "query": "Can I get a quote or project estimate?"
+    },
+    {
+      "id": "Q14",
+      "query": "How long could my web application take to build?"
+    },
+    {
+      "id": "Q15",
+      "query": "Do you work with startups and what is your process?"
+    }
+  ],
+  "metrics_definition": {
+    "top_1_accuracy": "Fraction of queries whose first result is labelled relevant.",
+    "recall_at_k": "Fraction of labelled relevant documents retrieved in the top K, averaged across queries.",
+    "precision_at_k": "Fraction of top K results labelled relevant, averaged across queries.",
+    "mrr_at_k": "Mean reciprocal rank of the first relevant result within K.",
+    "ndcg_at_k": "Mean normalized discounted cumulative gain with binary relevance within K."
+  },
+  "summary": {
+    "baseline_similarity": {
+      "query_count": 15,
+      "top_1_accuracy": 0.9333333333333333,
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr_at_k": 0.9666666666666667,
+      "ndcg_at_k": 0.9753953169047639
+    },
+    "query_normalized": {
+      "query_count": 15,
+      "top_1_accuracy": 1.0,
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0
+    },
+    "metadata_filtered": {
+      "query_count": 15,
+      "top_1_accuracy": 0.9333333333333333,
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr_at_k": 0.9666666666666667,
+      "ndcg_at_k": 0.9753953169047639
+    },
+    "optimized_hybrid": {
+      "query_count": 15,
+      "top_1_accuracy": 1.0,
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0
+    }
+  },
+  "results": [
+    {
+      "query_id": "Q01",
+      "query": "How do I get in touch with XICTEK about a project?",
+      "method": "baseline_similarity",
+      "relevant_document_ids": [
+        "contact_general"
+      ],
+      "top_k_document_ids": [
+        "contact_general",
+        "project_faq",
+        "office_location"
+      ],
+      "top_1_document_id": "contact_general",
+      "top_1_correct": true,
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0
+    },
+    {
+      "query_id": "Q01",
+      "query": "How do I get in touch with XICTEK about a project?",
+      "method": "query_normalized",
+      "relevant_document_ids": [
+        "contact_general"
+      ],
+      "top_k_document_ids": [
+        "contact_general",
+        "project_faq",
+        "office_location"
+      ],
+      "top_1_document_id": "contact_general",
+      "top_1_correct": true,
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0
+    },
+    {
+      "query_id": "Q01",
+      "query": "How do I get in touch with XICTEK about a project?",
+      "method": "metadata_filtered",
+      "relevant_document_ids": [
+        "contact_general"
+      ],
+      "top_k_document_ids": [
+        "contact_general"
+      ],
+      "top_1_document_id": "contact_general",
+      "top_1_correct": true,
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0
+    },
+    {
+      "query_id": "Q01",
+      "query": "How do I get in touch with XICTEK about a project?",
+      "method": "optimized_hybrid",
+      "relevant_document_ids": [
+        "contact_general"
+      ],
+      "top_k_document_ids": [
+        "contact_general"
+      ],
+      "top_1_document_id": "contact_general",
+      "top_1_correct": true,
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0
+    },
+    {
+      "query_id": "Q02",
+      "query": "Where can I send my product idea?",
+      "method": "baseline_similarity",
+      "relevant_document_ids": [
+        "contact_general"
+      ],
+      "top_k_document_ids": [
+        "contact_general",
+        "contact_form",
+        "office_hours_phone"
+      ],
+      "top_1_document_id": "contact_general",
+      "top_1_correct": true,
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0
+    },
+    {
+      "query_id": "Q02",
+      "query": "Where can I send my product idea?",
+      "method": "query_normalized",
+      "relevant_document_ids": [
+        "contact_general"
+      ],
+      "top_k_document_ids": [
+        "contact_general",
+        "office_location",
+        "office_hours_phone"
+      ],
+      "top_1_document_id": "contact_general",
+      "top_1_correct": true,
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0
+    },
+    {
+      "query_id": "Q02",
+      "query": "Where can I send my product idea?",
+      "method": "metadata_filtered",
+      "relevant_document_ids": [
+        "contact_general"
+      ],
+      "top_k_document_ids": [
+        "contact_general"
+      ],
+      "top_1_document_id": "contact_general",
+      "top_1_correct": true,
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0
+    },
+    {
+      "query_id": "Q02",
+      "query": "Where can I send my product idea?",
+      "method": "optimized_hybrid",
+      "relevant_document_ids": [
+        "contact_general"
+      ],
+      "top_k_document_ids": [
+        "contact_general"
+      ],
+      "top_1_document_id": "contact_general",
+      "top_1_correct": true,
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0
+    },
+    {
+      "query_id": "Q03",
+      "query": "What is the contact form asking me to fill in?",
+      "method": "baseline_similarity",
+      "relevant_document_ids": [
+        "contact_form"
+      ],
+      "top_k_document_ids": [
+        "contact_form",
+        "contact_general",
+        "office_hours_phone"
+      ],
+      "top_1_document_id": "contact_form",
+      "top_1_correct": true,
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0
+    },
+    {
+      "query_id": "Q03",
+      "query": "What is the contact form asking me to fill in?",
+      "method": "query_normalized",
+      "relevant_document_ids": [
+        "contact_form"
+      ],
+      "top_k_document_ids": [
+        "contact_form",
+        "contact_general",
+        "office_hours_phone"
+      ],
+      "top_1_document_id": "contact_form",
+      "top_1_correct": true,
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0
+    },
+    {
+      "query_id": "Q03",
+      "query": "What is the contact form asking me to fill in?",
+      "method": "metadata_filtered",
+      "relevant_document_ids": [
+        "contact_form"
+      ],
+      "top_k_document_ids": [
+        "contact_form"
+      ],
+      "top_1_document_id": "contact_form",
+      "top_1_correct": true,
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0
+    },
+    {
+      "query_id": "Q03",
+      "query": "What is the contact form asking me to fill in?",
+      "method": "optimized_hybrid",
+      "relevant_document_ids": [
+        "contact_form"
+      ],
+      "top_k_document_ids": [
+        "contact_form"
+      ],
+      "top_1_document_id": "contact_form",
+      "top_1_correct": true,
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0
+    },
+    {
+      "query_id": "Q04",
+      "query": "Which fields are required on the inquiry form?",
+      "method": "baseline_similarity",
+      "relevant_document_ids": [
+        "contact_form"
+      ],
+      "top_k_document_ids": [
+        "contact_form",
+        "office_hours_phone",
+        "project_faq"
+      ],
+      "top_1_document_id": "contact_form",
+      "top_1_correct": true,
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0
+    },
+    {
+      "query_id": "Q04",
+      "query": "Which fields are required on the inquiry form?",
+      "method": "query_normalized",
+      "relevant_document_ids": [
+        "contact_form"
+      ],
+      "top_k_document_ids": [
+        "contact_form",
+        "office_hours_phone",
+        "contact_general"
+      ],
+      "top_1_document_id": "contact_form",
+      "top_1_correct": true,
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0
+    },
+    {
+      "query_id": "Q04",
+      "query": "Which fields are required on the inquiry form?",
+      "method": "metadata_filtered",
+      "relevant_document_ids": [
+        "contact_form"
+      ],
+      "top_k_document_ids": [
+        "contact_form"
+      ],
+      "top_1_document_id": "contact_form",
+      "top_1_correct": true,
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0
+    },
+    {
+      "query_id": "Q04",
+      "query": "Which fields are required on the inquiry form?",
+      "method": "optimized_hybrid",
+      "relevant_document_ids": [
+        "contact_form"
+      ],
+      "top_k_document_ids": [
+        "contact_form"
+      ],
+      "top_1_document_id": "contact_form",
+      "top_1_correct": true,
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0
+    },
+    {
+      "query_id": "Q05",
+      "query": "Does the contact page confirm my submission?",
+      "method": "baseline_similarity",
+      "relevant_document_ids": [
+        "contact_form"
+      ],
+      "top_k_document_ids": [
+        "contact_form",
+        "contact_general",
+        "office_hours_phone"
+      ],
+      "top_1_document_id": "contact_form",
+      "top_1_correct": true,
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0
+    },
+    {
+      "query_id": "Q05",
+      "query": "Does the contact page confirm my submission?",
+      "method": "query_normalized",
+      "relevant_document_ids": [
+        "contact_form"
+      ],
+      "top_k_document_ids": [
+        "contact_form",
+        "contact_general",
+        "office_hours_phone"
+      ],
+      "top_1_document_id": "contact_form",
+      "top_1_correct": true,
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0
+    },
+    {
+      "query_id": "Q05",
+      "query": "Does the contact page confirm my submission?",
+      "method": "metadata_filtered",
+      "relevant_document_ids": [
+        "contact_form"
+      ],
+      "top_k_document_ids": [
+        "contact_form"
+      ],
+      "top_1_document_id": "contact_form",
+      "top_1_correct": true,
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0
+    },
+    {
+      "query_id": "Q05",
+      "query": "Does the contact page confirm my submission?",
+      "method": "optimized_hybrid",
+      "relevant_document_ids": [
+        "contact_form"
+      ],
+      "top_k_document_ids": [
+        "contact_form"
+      ],
+      "top_1_document_id": "contact_form",
+      "top_1_correct": true,
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0
+    },
+    {
+      "query_id": "Q06",
+      "query": "Where is the XICTEK office located?",
+      "method": "baseline_similarity",
+      "relevant_document_ids": [
+        "office_location"
+      ],
+      "top_k_document_ids": [
+        "office_hours_phone",
+        "office_location",
+        "contact_form"
+      ],
+      "top_1_document_id": "office_hours_phone",
+      "top_1_correct": false,
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr_at_k": 0.5,
+      "ndcg_at_k": 0.6309297535714575
+    },
+    {
+      "query_id": "Q06",
+      "query": "Where is the XICTEK office located?",
+      "method": "query_normalized",
+      "relevant_document_ids": [
+        "office_location"
+      ],
+      "top_k_document_ids": [
+        "office_location",
+        "office_hours_phone",
+        "contact_form"
+      ],
+      "top_1_document_id": "office_location",
+      "top_1_correct": true,
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0
+    },
+    {
+      "query_id": "Q06",
+      "query": "Where is the XICTEK office located?",
+      "method": "metadata_filtered",
+      "relevant_document_ids": [
+        "office_location"
+      ],
+      "top_k_document_ids": [
+        "office_hours_phone",
+        "office_location"
+      ],
+      "top_1_document_id": "office_hours_phone",
+      "top_1_correct": false,
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr_at_k": 0.5,
+      "ndcg_at_k": 0.6309297535714575
+    },
+    {
+      "query_id": "Q06",
+      "query": "Where is the XICTEK office located?",
+      "method": "optimized_hybrid",
+      "relevant_document_ids": [
+        "office_location"
+      ],
+      "top_k_document_ids": [
+        "office_location",
+        "office_hours_phone"
+      ],
+      "top_1_document_id": "office_location",
+      "top_1_correct": true,
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0
+    },
+    {
+      "query_id": "Q07",
+      "query": "What is the company's street address and city?",
+      "method": "baseline_similarity",
+      "relevant_document_ids": [
+        "office_location"
+      ],
+      "top_k_document_ids": [
+        "office_location",
+        "contact_general",
+        "contact_form"
+      ],
+      "top_1_document_id": "office_location",
+      "top_1_correct": true,
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0
+    },
+    {
+      "query_id": "Q07",
+      "query": "What is the company's street address and city?",
+      "method": "query_normalized",
+      "relevant_document_ids": [
+        "office_location"
+      ],
+      "top_k_document_ids": [
+        "office_location",
+        "contact_general",
+        "contact_form"
+      ],
+      "top_1_document_id": "office_location",
+      "top_1_correct": true,
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0
+    },
+    {
+      "query_id": "Q07",
+      "query": "What is the company's street address and city?",
+      "method": "metadata_filtered",
+      "relevant_document_ids": [
+        "office_location"
+      ],
+      "top_k_document_ids": [
+        "office_location",
+        "office_hours_phone"
+      ],
+      "top_1_document_id": "office_location",
+      "top_1_correct": true,
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0
+    },
+    {
+      "query_id": "Q07",
+      "query": "What is the company's street address and city?",
+      "method": "optimized_hybrid",
+      "relevant_document_ids": [
+        "office_location"
+      ],
+      "top_k_document_ids": [
+        "office_location",
+        "office_hours_phone"
+      ],
+      "top_1_document_id": "office_location",
+      "top_1_correct": true,
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0
+    },
+    {
+      "query_id": "Q08",
+      "query": "What are the office opening hours?",
+      "method": "baseline_similarity",
+      "relevant_document_ids": [
+        "office_hours_phone"
+      ],
+      "top_k_document_ids": [
+        "office_hours_phone",
+        "office_location",
+        "post_launch_support"
+      ],
+      "top_1_document_id": "office_hours_phone",
+      "top_1_correct": true,
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0
+    },
+    {
+      "query_id": "Q08",
+      "query": "What are the office opening hours?",
+      "method": "query_normalized",
+      "relevant_document_ids": [
+        "office_hours_phone"
+      ],
+      "top_k_document_ids": [
+        "office_hours_phone",
+        "office_location",
+        "post_launch_support"
+      ],
+      "top_1_document_id": "office_hours_phone",
+      "top_1_correct": true,
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0
+    },
+    {
+      "query_id": "Q08",
+      "query": "What are the office opening hours?",
+      "method": "metadata_filtered",
+      "relevant_document_ids": [
+        "office_hours_phone"
+      ],
+      "top_k_document_ids": [
+        "office_hours_phone",
+        "office_location"
+      ],
+      "top_1_document_id": "office_hours_phone",
+      "top_1_correct": true,
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0
+    },
+    {
+      "query_id": "Q08",
+      "query": "What are the office opening hours?",
+      "method": "optimized_hybrid",
+      "relevant_document_ids": [
+        "office_hours_phone"
+      ],
+      "top_k_document_ids": [
+        "office_hours_phone",
+        "office_location"
+      ],
+      "top_1_document_id": "office_hours_phone",
+      "top_1_correct": true,
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0
+    },
+    {
+      "query_id": "Q09",
+      "query": "What phone number should I call?",
+      "method": "baseline_similarity",
+      "relevant_document_ids": [
+        "office_hours_phone"
+      ],
+      "top_k_document_ids": [
+        "office_hours_phone",
+        "contact_general",
+        "contact_form"
+      ],
+      "top_1_document_id": "office_hours_phone",
+      "top_1_correct": true,
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0
+    },
+    {
+      "query_id": "Q09",
+      "query": "What phone number should I call?",
+      "method": "query_normalized",
+      "relevant_document_ids": [
+        "office_hours_phone"
+      ],
+      "top_k_document_ids": [
+        "office_hours_phone",
+        "contact_general",
+        "contact_form"
+      ],
+      "top_1_document_id": "office_hours_phone",
+      "top_1_correct": true,
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0
+    },
+    {
+      "query_id": "Q09",
+      "query": "What phone number should I call?",
+      "method": "metadata_filtered",
+      "relevant_document_ids": [
+        "office_hours_phone"
+      ],
+      "top_k_document_ids": [
+        "office_hours_phone",
+        "office_location"
+      ],
+      "top_1_document_id": "office_hours_phone",
+      "top_1_correct": true,
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0
+    },
+    {
+      "query_id": "Q09",
+      "query": "What phone number should I call?",
+      "method": "optimized_hybrid",
+      "relevant_document_ids": [
+        "office_hours_phone"
+      ],
+      "top_k_document_ids": [
+        "office_hours_phone",
+        "office_location"
+      ],
+      "top_1_document_id": "office_hours_phone",
+      "top_1_correct": true,
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0
+    },
+    {
+      "query_id": "Q10",
+      "query": "Can I visit your office? Please share the map.",
+      "method": "baseline_similarity",
+      "relevant_document_ids": [
+        "office_location"
+      ],
+      "top_k_document_ids": [
+        "office_location",
+        "office_hours_phone",
+        "contact_form"
+      ],
+      "top_1_document_id": "office_location",
+      "top_1_correct": true,
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0
+    },
+    {
+      "query_id": "Q10",
+      "query": "Can I visit your office? Please share the map.",
+      "method": "query_normalized",
+      "relevant_document_ids": [
+        "office_location"
+      ],
+      "top_k_document_ids": [
+        "office_location",
+        "office_hours_phone",
+        "contact_form"
+      ],
+      "top_1_document_id": "office_location",
+      "top_1_correct": true,
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0
+    },
+    {
+      "query_id": "Q10",
+      "query": "Can I visit your office? Please share the map.",
+      "method": "metadata_filtered",
+      "relevant_document_ids": [
+        "office_location"
+      ],
+      "top_k_document_ids": [
+        "office_location",
+        "office_hours_phone"
+      ],
+      "top_1_document_id": "office_location",
+      "top_1_correct": true,
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0
+    },
+    {
+      "query_id": "Q10",
+      "query": "Can I visit your office? Please share the map.",
+      "method": "optimized_hybrid",
+      "relevant_document_ids": [
+        "office_location"
+      ],
+      "top_k_document_ids": [
+        "office_location",
+        "office_hours_phone"
+      ],
+      "top_1_document_id": "office_location",
+      "top_1_correct": true,
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0
+    },
+    {
+      "query_id": "Q11",
+      "query": "Do you provide support after launch?",
+      "method": "baseline_similarity",
+      "relevant_document_ids": [
+        "post_launch_support"
+      ],
+      "top_k_document_ids": [
+        "post_launch_support",
+        "office_location",
+        "contact_general"
+      ],
+      "top_1_document_id": "post_launch_support",
+      "top_1_correct": true,
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0
+    },
+    {
+      "query_id": "Q11",
+      "query": "Do you provide support after launch?",
+      "method": "query_normalized",
+      "relevant_document_ids": [
+        "post_launch_support"
+      ],
+      "top_k_document_ids": [
+        "post_launch_support",
+        "office_location",
+        "contact_general"
+      ],
+      "top_1_document_id": "post_launch_support",
+      "top_1_correct": true,
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0
+    },
+    {
+      "query_id": "Q11",
+      "query": "Do you provide support after launch?",
+      "method": "metadata_filtered",
+      "relevant_document_ids": [
+        "post_launch_support"
+      ],
+      "top_k_document_ids": [
+        "post_launch_support"
+      ],
+      "top_1_document_id": "post_launch_support",
+      "top_1_correct": true,
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0
+    },
+    {
+      "query_id": "Q11",
+      "query": "Do you provide support after launch?",
+      "method": "optimized_hybrid",
+      "relevant_document_ids": [
+        "post_launch_support"
+      ],
+      "top_k_document_ids": [
+        "post_launch_support"
+      ],
+      "top_1_document_id": "post_launch_support",
+      "top_1_correct": true,
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0
+    },
+    {
+      "query_id": "Q12",
+      "query": "What are your maintenance response times and support hours?",
+      "method": "baseline_similarity",
+      "relevant_document_ids": [
+        "post_launch_support"
+      ],
+      "top_k_document_ids": [
+        "post_launch_support",
+        "office_hours_phone",
+        "project_faq"
+      ],
+      "top_1_document_id": "post_launch_support",
+      "top_1_correct": true,
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0
+    },
+    {
+      "query_id": "Q12",
+      "query": "What are your maintenance response times and support hours?",
+      "method": "query_normalized",
+      "relevant_document_ids": [
+        "post_launch_support"
+      ],
+      "top_k_document_ids": [
+        "post_launch_support",
+        "office_hours_phone",
+        "contact_general"
+      ],
+      "top_1_document_id": "post_launch_support",
+      "top_1_correct": true,
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0
+    },
+    {
+      "query_id": "Q12",
+      "query": "What are your maintenance response times and support hours?",
+      "method": "metadata_filtered",
+      "relevant_document_ids": [
+        "post_launch_support"
+      ],
+      "top_k_document_ids": [
+        "post_launch_support"
+      ],
+      "top_1_document_id": "post_launch_support",
+      "top_1_correct": true,
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0
+    },
+    {
+      "query_id": "Q12",
+      "query": "What are your maintenance response times and support hours?",
+      "method": "optimized_hybrid",
+      "relevant_document_ids": [
+        "post_launch_support"
+      ],
+      "top_k_document_ids": [
+        "post_launch_support"
+      ],
+      "top_1_document_id": "post_launch_support",
+      "top_1_correct": true,
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0
+    },
+    {
+      "query_id": "Q13",
+      "query": "Can I get a quote or project estimate?",
+      "method": "baseline_similarity",
+      "relevant_document_ids": [
+        "contact_general"
+      ],
+      "top_k_document_ids": [
+        "contact_general",
+        "project_faq",
+        "office_location"
+      ],
+      "top_1_document_id": "contact_general",
+      "top_1_correct": true,
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0
+    },
+    {
+      "query_id": "Q13",
+      "query": "Can I get a quote or project estimate?",
+      "method": "query_normalized",
+      "relevant_document_ids": [
+        "contact_general"
+      ],
+      "top_k_document_ids": [
+        "contact_general",
+        "project_faq",
+        "office_location"
+      ],
+      "top_1_document_id": "contact_general",
+      "top_1_correct": true,
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0
+    },
+    {
+      "query_id": "Q13",
+      "query": "Can I get a quote or project estimate?",
+      "method": "metadata_filtered",
+      "relevant_document_ids": [
+        "contact_general"
+      ],
+      "top_k_document_ids": [
+        "contact_general"
+      ],
+      "top_1_document_id": "contact_general",
+      "top_1_correct": true,
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0
+    },
+    {
+      "query_id": "Q13",
+      "query": "Can I get a quote or project estimate?",
+      "method": "optimized_hybrid",
+      "relevant_document_ids": [
+        "contact_general"
+      ],
+      "top_k_document_ids": [
+        "contact_general"
+      ],
+      "top_1_document_id": "contact_general",
+      "top_1_correct": true,
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0
+    },
+    {
+      "query_id": "Q14",
+      "query": "How long could my web application take to build?",
+      "method": "baseline_similarity",
+      "relevant_document_ids": [
+        "project_faq"
+      ],
+      "top_k_document_ids": [
+        "project_faq",
+        "contact_general",
+        "office_hours_phone"
+      ],
+      "top_1_document_id": "project_faq",
+      "top_1_correct": true,
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0
+    },
+    {
+      "query_id": "Q14",
+      "query": "How long could my web application take to build?",
+      "method": "query_normalized",
+      "relevant_document_ids": [
+        "project_faq"
+      ],
+      "top_k_document_ids": [
+        "project_faq",
+        "contact_general",
+        "office_hours_phone"
+      ],
+      "top_1_document_id": "project_faq",
+      "top_1_correct": true,
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0
+    },
+    {
+      "query_id": "Q14",
+      "query": "How long could my web application take to build?",
+      "method": "metadata_filtered",
+      "relevant_document_ids": [
+        "project_faq"
+      ],
+      "top_k_document_ids": [
+        "project_faq"
+      ],
+      "top_1_document_id": "project_faq",
+      "top_1_correct": true,
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0
+    },
+    {
+      "query_id": "Q14",
+      "query": "How long could my web application take to build?",
+      "method": "optimized_hybrid",
+      "relevant_document_ids": [
+        "project_faq"
+      ],
+      "top_k_document_ids": [
+        "project_faq"
+      ],
+      "top_1_document_id": "project_faq",
+      "top_1_correct": true,
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0
+    },
+    {
+      "query_id": "Q15",
+      "query": "Do you work with startups and what is your process?",
+      "method": "baseline_similarity",
+      "relevant_document_ids": [
+        "project_faq"
+      ],
+      "top_k_document_ids": [
+        "project_faq",
+        "contact_form",
+        "contact_general"
+      ],
+      "top_1_document_id": "project_faq",
+      "top_1_correct": true,
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0
+    },
+    {
+      "query_id": "Q15",
+      "query": "Do you work with startups and what is your process?",
+      "method": "query_normalized",
+      "relevant_document_ids": [
+        "project_faq"
+      ],
+      "top_k_document_ids": [
+        "project_faq",
+        "contact_form",
+        "contact_general"
+      ],
+      "top_1_document_id": "project_faq",
+      "top_1_correct": true,
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0
+    },
+    {
+      "query_id": "Q15",
+      "query": "Do you work with startups and what is your process?",
+      "method": "metadata_filtered",
+      "relevant_document_ids": [
+        "project_faq"
+      ],
+      "top_k_document_ids": [
+        "project_faq"
+      ],
+      "top_1_document_id": "project_faq",
+      "top_1_correct": true,
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0
+    },
+    {
+      "query_id": "Q15",
+      "query": "Do you work with startups and what is your process?",
+      "method": "optimized_hybrid",
+      "relevant_document_ids": [
+        "project_faq"
+      ],
+      "top_k_document_ids": [
+        "project_faq"
+      ],
+      "top_1_document_id": "project_faq",
+      "top_1_correct": true,
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0
+    }
+  ]
+}

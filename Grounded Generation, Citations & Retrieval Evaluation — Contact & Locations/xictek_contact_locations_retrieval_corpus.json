@@ -1,0 +1,145 @@
+{
+  "source_note": "Curated from the publicly retrievable XICTEK Systems Contact page and the previously prepared contact/location cleanup blocks. These records are evaluation fixtures, not a production knowledge-base export.",
+  "documents": [
+    {
+      "id": "contact_general",
+      "title": "General project and business inquiries",
+      "category": "contact",
+      "source_url": "https://www.xicteksystems.com/contact",
+      "verified": true,
+      "text": "XICTEK Systems invites visitors to contact the company about a project, product idea, operational challenge, consultation, or to learn more about its work. Use the official Contact Us page. The Contact page text reviewed does not verify a direct support email or telephone number."
+    },
+    {
+      "id": "contact_form",
+      "title": "Contact form details",
+      "category": "form",
+      "source_url": "https://www.xicteksystems.com/contact",
+      "verified": true,
+      "text": "The official Contact Us page is the contact form destination. The retrieved page text does not expose the current form field labels, required or optional status, or submission confirmation. Do not infer fields or claim that a form was submitted."
+    },
+    {
+      "id": "office_location",
+      "title": "Office address and location",
+      "category": "location",
+      "source_url": "https://www.xicteksystems.com/contact",
+      "verified": true,
+      "text": "The reviewed official Contact page text does not publish a verifiable office address, city, country, map, or visitor access details. Do not infer or invent a location. Direct visitors to the Contact Us page for inquiries."
+    },
+    {
+      "id": "office_hours_phone",
+      "title": "Office hours and telephone",
+      "category": "location",
+      "source_url": "https://www.xicteksystems.com/contact",
+      "verified": true,
+      "text": "The reviewed official Contact page text does not state office hours or a telephone number. These details are not verified. Direct visitors to the Contact Us page rather than guessing."
+    },
+    {
+      "id": "post_launch_support",
+      "title": "Post-launch maintenance and support",
+      "category": "support",
+      "source_url": "https://www.xicteksystems.com/contact",
+      "verified": true,
+      "text": "XICTEK Systems says it offers ongoing maintenance, support, and enhancement packages after launch. The reviewed Contact page does not specify support hours, response times, an SLA, or an emergency support channel. Use the Contact Us page to ask about support."
+    },
+    {
+      "id": "project_faq",
+      "title": "Project timelines, process, and customer fit",
+      "category": "project",
+      "source_url": "https://www.xicteksystems.com/contact",
+      "verified": true,
+      "text": "Project timelines vary by scope. The Contact page gives examples: a simple web app may take 4 to 8 weeks and a complex enterprise system may take 3 to 6 months; detailed timelines are provided during discovery. XICTEK works with startups, SMEs, and enterprises, and describes an agile process with regular sprints, demos, and feedback."
+    }
+  ],
+  "queries": [
+    {
+      "id": "Q01",
+      "query": "How do I get in touch with XICTEK about a project?",
+      "expected_categories": ["contact"],
+      "relevant_document_ids": ["contact_general"]
+    },
+    {
+      "id": "Q02",
+      "query": "Where can I send my product idea?",
+      "expected_categories": ["contact"],
+      "relevant_document_ids": ["contact_general"]
+    },
+    {
+      "id": "Q03",
+      "query": "What is the contact form asking me to fill in?",
+      "expected_categories": ["form"],
+      "relevant_document_ids": ["contact_form"]
+    },
+    {
+      "id": "Q04",
+      "query": "Which fields are required on the inquiry form?",
+      "expected_categories": ["form"],
+      "relevant_document_ids": ["contact_form"]
+    },
+    {
+      "id": "Q05",
+      "query": "Does the contact page confirm my submission?",
+      "expected_categories": ["form"],
+      "relevant_document_ids": ["contact_form"]
+    },
+    {
+      "id": "Q06",
+      "query": "Where is the XICTEK office located?",
+      "expected_categories": ["location"],
+      "relevant_document_ids": ["office_location"]
+    },
+    {
+      "id": "Q07",
+      "query": "What is the company's street address and city?",
+      "expected_categories": ["location"],
+      "relevant_document_ids": ["office_location"]
+    },
+    {
+      "id": "Q08",
+      "query": "What are the office opening hours?",
+      "expected_categories": ["location"],
+      "relevant_document_ids": ["office_hours_phone"]
+    },
+    {
+      "id": "Q09",
+      "query": "What phone number should I call?",
+      "expected_categories": ["location"],
+      "relevant_document_ids": ["office_hours_phone"]
+    },
+    {
+      "id": "Q10",
+      "query": "Can I visit your office? Please share the map.",
+      "expected_categories": ["location"],
+      "relevant_document_ids": ["office_location"]
+    },
+    {
+      "id": "Q11",
+      "query": "Do you provide support after launch?",
+      "expected_categories": ["support"],
+      "relevant_document_ids": ["post_launch_support"]
+    },
+    {
+      "id": "Q12",
+      "query": "What are your maintenance response times and support hours?",
+      "expected_categories": ["support"],
+      "relevant_document_ids": ["post_launch_support"]
+    },
+    {
+      "id": "Q13",
+      "query": "Can I get a quote or project estimate?",
+      "expected_categories": ["contact"],
+      "relevant_document_ids": ["contact_general"]
+    },
+    {
+      "id": "Q14",
+      "query": "How long could my web application take to build?",
+      "expected_categories": ["project"],
+      "relevant_document_ids": ["project_faq"]
+    },
+    {
+      "id": "Q15",
+      "query": "Do you work with startups and what is your process?",
+      "expected_categories": ["project"],
+      "relevant_document_ids": ["project_faq"]
+    }
+  ]
+}
