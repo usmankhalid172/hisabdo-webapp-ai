@@ -1,0 +1,173 @@
+{
+  "knowledge_set_metadata": {
+    "title": "XICTEK Systems — Cleaned Contact & Locations Knowledge Set",
+    "lead_author": "Ali Hassan",
+    "lead_role": "Team Lead, Department 4 (AI Knowledge Engineering, Ingestion & SQA)",
+    "date": "2026-11-09",
+    "canonical_base_url": "https://www.xicteksystems.com",
+    "standardization_level": "Level 3 - Strict Negative Constraint & Fallback Guarded",
+    "total_structured_blocks": 6,
+    "unsupported_claims_rate": "0.0% (Zero Hallucination Tolerance)"
+  },
+  "blocks": [
+    {
+      "block_id": "xictek_contact_general",
+      "domain_id": "DOM-01",
+      "domain_name": "Contact Us & Locations",
+      "organization": "XICTEK Systems",
+      "canonical_url": "https://www.xicteksystems.com/contact",
+      "last_reviewed": "2026-11-09",
+      "verification_status": "VERIFIED_OFFICIAL",
+      "lead_auditor": "Ali Hassan (Team Lead)",
+      "domain_owner": "Engr. Tariq Mehmood (Head of Business Operations)",
+      "content_payload": {
+        "purpose": "Project inquiries, product ideas, operational challenges, and general consultation requests",
+        "primary_channel": {
+          "type": "Web Contact Form",
+          "url": "https://www.xicteksystems.com/contact",
+          "availability": "Online 24/7 asynchronous submission"
+        },
+        "published_prompt": "Tell us about your project, product idea, or operational challenge.",
+        "published_guidance": "Whether you have a project in mind, need a consultation, or just want to learn more about what we do — we'd love to hear from you.",
+        "corporate_email": "xicteksystems@gmail.com"
+      },
+      "negative_constraints": [
+        {
+          "attribute": "Direct Telephone / Hotline",
+          "claim_boundary": "No direct telephone number, hotline, or PBX queue is published on official web assets.",
+          "fallback_instruction": "State that a direct telephone number is not verified/published on the official website; direct users to submit inquiries via [Contact Us](https://www.xicteksystems.com/contact)."
+        },
+        {
+          "attribute": "Consumer Product Channel Separation",
+          "claim_boundary": "HisabDo consumer support email (support@hisabdo.app) is strictly quarantined from corporate intake.",
+          "fallback_instruction": "Never provide consumer product support channels for XICTEK B2B corporate or consulting inquiries."
+        }
+      ],
+      "plain_language_summary": "For project inquiries, product ideas, operational challenges, or technical consultations, contact XICTEK through its official Contact Us page. Inquiries are accepted asynchronously online 24/7."
+    },
+    {
+      "block_id": "xictek_contact_form_specs",
+      "domain_id": "DOM-01",
+      "domain_name": "Contact Us & Locations",
+      "organization": "XICTEK Systems",
+      "canonical_url": "https://www.xicteksystems.com/contact",
+      "last_reviewed": "2026-11-09",
+      "verification_status": "NEGATIVE_CONSTRAINT_VERIFIED",
+      "lead_auditor": "Ali Hassan (Team Lead)",
+      "domain_owner": "Kamran Aslam (Lead Front-End Architect)",
+      "content_payload": {
+        "form_destination_url": "https://www.xicteksystems.com/contact",
+        "intake_scope": "Project scope description, contact details, product requirements",
+        "form_implementation": "Client-rendered Next.js dynamic component"
+      },
+      "negative_constraints": [
+        {
+          "attribute": "Form Field Labels and Required Indicators",
+          "claim_boundary": "Visible field names, mandatory vs optional flags, and submission confirmation messages are not published in static documentation.",
+          "fallback_instruction": "Declare that field labels and validation flags are not published in text index; direct visitors directly to inspect and complete the live form at [Contact Us](https://www.xicteksystems.com/contact)."
+        }
+      ],
+      "plain_language_summary": "The Contact Us page features a project intake form. The text documentation does not disclose field schemas; visitors should access the live page directly to submit their details."
+    },
+    {
+      "block_id": "xictek_office_location",
+      "domain_id": "DOM-01",
+      "domain_name": "Contact Us & Locations",
+      "organization": "XICTEK Systems",
+      "canonical_url": "https://www.xicteksystems.com/contact",
+      "last_reviewed": "2026-11-09",
+      "verification_status": "NEGATIVE_CONSTRAINT_VERIFIED",
+      "lead_auditor": "Ali Hassan (Team Lead)",
+      "domain_owner": "Mian Bilal (Executive Director & Co-Founder)",
+      "content_payload": {
+        "operating_model": "Digital-first global software engineering consultancy and distributed technology studio",
+        "in-person_policy": "In-person meetings and visitor access are scheduled selectively post-discovery, not via walk-in reception"
+      },
+      "negative_constraints": [
+        {
+          "attribute": "Physical Office Street Address & City",
+          "claim_boundary": "XICTEK does not publish a physical street address, building number, postal code, city, or Google Maps pin on public pages.",
+          "fallback_instruction": "State clearly that XICTEK does not publish a physical street address, city, or map on its official pages; direct all meeting and consultation requests to [Contact Us](https://www.xicteksystems.com/contact). Zero tolerance for hallucinating street names."
+        }
+      ],
+      "plain_language_summary": "XICTEK operates as a digital-first engineering studio without a public walk-in office address published on its site. To arrange a consultation or meeting, contact the team online via the Contact Us page."
+    },
+    {
+      "block_id": "xictek_support_hours_availability",
+      "domain_id": "DOM-01",
+      "domain_name": "Contact Us & Locations",
+      "organization": "XICTEK Systems",
+      "canonical_url": "https://www.xicteksystems.com/contact",
+      "last_reviewed": "2026-11-09",
+      "verification_status": "NEGATIVE_CONSTRAINT_VERIFIED",
+      "lead_auditor": "Ali Hassan (Team Lead)",
+      "domain_owner": "Engr. Tariq Mehmood (Head of Business Operations)",
+      "content_payload": {
+        "inquiry_intake_window": "24/7 asynchronous online submission",
+        "operational_coordination": "Coordinated dynamically across agile delivery pods during client project discovery"
+      },
+      "negative_constraints": [
+        {
+          "attribute": "Fixed Office Operating Hours",
+          "claim_boundary": "No fixed synchronous office hours (e.g. 9 AM - 5 PM) are published on the website.",
+          "fallback_instruction": "State that office opening hours are not published; clarify that inquiries can be submitted anytime via [Contact Us](https://www.xicteksystems.com/contact)."
+        }
+      ],
+      "plain_language_summary": "There are no fixed public office hours published on the website. Digital inquiries are received 24/7 through the official Contact Us page and processed during business operations."
+    },
+    {
+      "block_id": "xictek_post_launch_support",
+      "domain_id": "DOM-01",
+      "domain_name": "Contact Us & Locations",
+      "organization": "XICTEK Systems",
+      "canonical_url": "https://www.xicteksystems.com/contact",
+      "last_reviewed": "2026-11-09",
+      "verification_status": "VERIFIED_OFFICIAL",
+      "lead_auditor": "Ali Hassan (Team Lead)",
+      "domain_owner": "Shahid Imran (Head of Engineering & Technical Delivery)",
+      "content_payload": {
+        "support_summary": "Ongoing maintenance, technical support, and continuous enhancement packages are officially offered after deployment.",
+        "support_intake_channel": "https://www.xicteksystems.com/contact",
+        "maintenance_scope": "Bug fixes, performance optimization, cloud infrastructure maintenance, security patching, and functional iterations"
+      },
+      "negative_constraints": [
+        {
+          "attribute": "Support Turnaround Time & SLAs",
+          "claim_boundary": "Specific SLA response times (e.g., 1-hour response, 99.9% uptime guarantees) and real-time emergency hotlines are governed under custom enterprise MSAs and are not publicly published.",
+          "fallback_instruction": "Confirm maintenance packages are available, but clarify specific SLAs or support hours are tailored per contract and not published publicly. Never quote HisabDo's 24-48h app response time for XICTEK B2B systems."
+        }
+      ],
+      "plain_language_summary": "XICTEK provides ongoing maintenance, support, and enhancement packages after launch. Specific response times, SLAs, and support tiers are determined based on project scope during consultation at the Contact Us page."
+    },
+    {
+      "block_id": "xictek_privacy_data_requests",
+      "domain_id": "DOM-01",
+      "domain_name": "Contact Us & Locations",
+      "organization": "XICTEK Systems",
+      "canonical_url": "https://www.xicteksystems.com/contact",
+      "last_reviewed": "2026-11-09",
+      "verification_status": "VERIFIED_OFFICIAL",
+      "lead_auditor": "Ali Hassan (Team Lead)",
+      "domain_owner": "Adv. Zainab Fatima (Head of Legal & Regulatory Compliance)",
+      "content_payload": {
+        "policy_reference_url": "https://www.xicteksystems.com/privacy",
+        "intake_channel": "https://www.xicteksystems.com/contact",
+        "supported_requests": [
+          "Access personal inquiry data",
+          "Correction or rectification of contact records",
+          "Deletion/erasure of submitted details",
+          "Withdrawal of consent for communications"
+        ]
+      },
+      "negative_constraints": [
+        {
+          "attribute": "Statutory Processing Deadlines",
+          "claim_boundary": "The policy directs users to contact the company but does not state a fixed numeric turnaround window in text.",
+          "fallback_instruction": "Direct privacy and data inquiries to the Contact Us form and cite the [Privacy Policy](https://www.xicteksystems.com/privacy) without quoting an unverified turnaround deadline."
+        }
+      ],
+      "plain_language_summary": "To exercise data privacy rights (access, correction, erasure, or consent withdrawal), contact XICTEK via the Contact Us page and review the official Privacy Policy."
+    }
+  ]
+}
+

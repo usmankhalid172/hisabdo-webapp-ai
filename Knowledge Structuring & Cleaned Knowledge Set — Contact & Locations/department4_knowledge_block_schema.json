@@ -1,0 +1,76 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Department4KnowledgeBlockSchema",
+  "description": "Standardized schema for all Department 4 Knowledge Base Blocks (Contact, Locations, Support, Company, Services). Enforces strict boundary verification and prohibits ungrounded hallucinations.",
+  "type": "object",
+  "required": [
+    "block_id",
+    "domain_id",
+    "domain_name",
+    "organization",
+    "canonical_url",
+    "last_reviewed",
+    "verification_status",
+    "lead_auditor",
+    "domain_owner",
+    "content_payload",
+    "negative_constraints",
+    "plain_language_summary"
+  ],
+  "properties": {
+    "block_id": {
+      "type": "string",
+      "pattern": "^(xictek|dept4)_[a-z0-9_]+$"
+    },
+    "domain_id": {
+      "type": "string",
+      "enum": ["DOM-01", "DOM-02", "DOM-03", "DOM-04", "DOM-05", "DOM-06", "DOM-07", "DOM-08", "DOM-09"]
+    },
+    "domain_name": {
+      "type": "string"
+    },
+    "organization": {
+      "type": "string",
+      "const": "XICTEK Systems"
+    },
+    "canonical_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "last_reviewed": {
+      "type": "string",
+      "format": "date"
+    },
+    "verification_status": {
+      "type": "string",
+      "enum": ["VERIFIED_OFFICIAL", "NEGATIVE_CONSTRAINT_VERIFIED", "PROVISIONAL_PENDING_DOMAIN_SIGN_OFF"]
+    },
+    "lead_auditor": {
+      "type": "string"
+    },
+    "domain_owner": {
+      "type": "string"
+    },
+    "content_payload": {
+      "type": "object",
+      "description": "Structured domain attributes containing verified facts."
+    },
+    "negative_constraints": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["attribute", "claim_boundary", "fallback_instruction"],
+        "properties": {
+          "attribute": { "type": "string" },
+          "claim_boundary": { "type": "string" },
+          "fallback_instruction": { "type": "string" }
+        }
+      }
+    },
+    "plain_language_summary": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": false
+}
+
