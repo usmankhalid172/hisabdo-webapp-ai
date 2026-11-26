@@ -611,10 +611,10 @@ for ci, lab in enumerate(["Evaluation Dimension", "Measured Value & SLA Verdict"
     set_docx_cell_bg(c, "123456")
     set_docx_cell_margins(c)
 
-for ri, (d, v) in enumerate(sum_rows):
+for ri, s in enumerate(sum_rows):
     row = t_sum.add_row()
     bg = "EAF2FB" if ri % 2 == 0 else "FFFFFF"
-    for ci, val in enumerate([d, f"{v[0]}  |  {v[2]}"]):
+    for ci, val in enumerate([s[0], f"{s[1]}  |  {s[3]}"]):
         c = row.cells[ci]
         c.text = val
         c.paragraphs[0].runs[0].font.size = DocxPt(9)
