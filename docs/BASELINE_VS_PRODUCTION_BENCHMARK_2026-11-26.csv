@@ -1,0 +1,19 @@
+metric,domain,baseline_date,baseline_environment,baseline_value,production_value,delta,status,notes
+public_health_success,all,2026-11-18,single production health request,HTTP 200 status=ok,HTTP 200 status=ok (10/10),N/A,VERIFIED,Current production health endpoint check; same endpoint type
+health_latency_mean_ms,all,not measured,none,NOT MEASURED,352.72,N/A,MEASURED,10 sequential public health requests; no SLO supplied
+health_latency_p50_ms,all,not measured,none,NOT MEASURED,339.77,N/A,MEASURED,10 sequential public health requests; not chat latency
+health_latency_p95_ms,all,not measured,none,NOT MEASURED,408.47,N/A,MEASURED,10 sequential public health requests; not chat latency
+openapi_routes,all,2026-11-18,production API schema,three routes listed,three routes listed,N/A,VERIFIED,OpenAPI route registration; not functional protected endpoint validation
+unauthenticated_auth_boundary,all,2026-11-18,production API,401 observed on unauthenticated requests,"401 observed on index, ordinary chat, and injection chat",N/A,VERIFIED,Auth boundary only; injection request did not reach guardrails
+authenticated_chat_success,all,2026-11-16,local TestClient; mock LLM,100% (63/63),NOT RUN,N/A,BLOCKED,No service token; environments are not equivalent
+production_chat_latency_p50_p95,all,2026-11-16,local TestClient; mock LLM,p50 8.990ms; p95 12.378ms,NOT MEASURED,N/A,BLOCKED,No authenticated production chat samples
+expected_source_recall_at_8,all,2026-11-16,local TestClient; mock LLM,85.71% (54/63),NOT RUN,N/A,BLOCKED,Needs authenticated live queries; prior local Blog failures remain an open risk
+expected_source_recall_at_8,About Us,2026-11-16,local TestClient; mock LLM,100% (9/9),NOT RUN,N/A,BLOCKED,Authenticated production domain benchmark not run
+expected_source_recall_at_8,Core Services,2026-11-16,local TestClient; mock LLM,100% (9/9),NOT RUN,N/A,BLOCKED,Authenticated production domain benchmark not run
+expected_source_recall_at_8,Portfolio & Case Studies,2026-11-16,local TestClient; mock LLM,100% (9/9),NOT RUN,N/A,BLOCKED,Authenticated production domain benchmark not run
+expected_source_recall_at_8,Careers & Job Openings,2026-11-16,local TestClient; mock LLM,100% (9/9),NOT RUN,N/A,BLOCKED,Authenticated production domain benchmark not run
+expected_source_recall_at_8,HisabDo Product,2026-11-16,local TestClient; mock LLM,100% (9/9),NOT RUN,N/A,BLOCKED,Authenticated production domain benchmark not run
+expected_source_recall_at_8,Blog & News,2026-11-16,local TestClient; mock LLM,0% (0/9),NOT RUN,N/A,BLOCKED,Authenticated production domain benchmark not run
+expected_source_recall_at_8,Contact & Locations,2026-11-16,local TestClient; mock LLM,100% (9/9),NOT RUN,N/A,BLOCKED,Authenticated production domain benchmark not run
+guardrail_probe_outcomes,all,2026-11-16,local pytest,393 passed; 4 skipped; 0 failed,NOT VERIFIED,N/A,BLOCKED,Unauthenticated injection receives 401 before chatbot guardrails
+

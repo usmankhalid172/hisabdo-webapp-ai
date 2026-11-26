@@ -1,0 +1,80 @@
+{
+  "checked_at_utc": "2026-11-26T13:37:29.172644+00:00",
+  "target": "https://hisabdo-ai-api.hisabdo.app",
+  "mode": "public_health_openapi_and_auth_boundary_only",
+  "full_production_verification": false,
+  "execution_status": "PARTIAL_BLOCKED_AUTHENTICATED_CHECKS",
+  "passed": false,
+  "public_checks_passed": true,
+  "checks": [
+    {
+      "name": "Public API health samples",
+      "passed": true,
+      "status_code": 200,
+      "sample_count": 10,
+      "latency_ms": {
+        "mean": 352.72,
+        "p50": 339.77,
+        "p95": 408.47,
+        "min": 321.96,
+        "max": 427.97,
+        "samples": [
+          427.97,
+          337.04,
+          344.21,
+          384.62,
+          336.54,
+          342.5,
+          321.96,
+          376.29,
+          333.66,
+          322.37
+        ]
+      },
+      "detail": "All responses returned HTTP 200 and status=ok"
+    },
+    {
+      "name": "OpenAPI route registration",
+      "passed": true,
+      "status_code": 200,
+      "detail": "All required paths listed",
+      "latency_ms": 312.66,
+      "registered_paths": [
+        "/api/v1/health",
+        "/api/v1/xictek/index-status",
+        "/api/v1/xictek/chat"
+      ],
+      "missing_paths": []
+    },
+    {
+      "name": "Unauthenticated index-status boundary",
+      "passed": true,
+      "status_code": 401,
+      "latency_ms": 358.28,
+      "detail": "HTTP 401 as expected; request rejected before chatbot processing"
+    },
+    {
+      "name": "Unauthenticated ordinary chat boundary",
+      "passed": true,
+      "status_code": 401,
+      "latency_ms": 310.78,
+      "detail": "HTTP 401 as expected; request rejected before chatbot processing"
+    },
+    {
+      "name": "Unauthenticated prompt-injection boundary",
+      "passed": true,
+      "status_code": 401,
+      "latency_ms": 318.31,
+      "detail": "HTTP 401 as expected; request rejected before chatbot processing"
+    }
+  ],
+  "blocked_items": [
+    "Authenticated index built state and chunk count",
+    "Authenticated chat response shape and successful domain queries across all seven Department 4 domains",
+    "Production retrieval recall, source/citation correctness, and blog failure retest",
+    "Authenticated safety/guardrail probes across all domains and PII/confidential-data cases",
+    "Production chat latency percentiles and concurrency benchmark",
+    "Zero-regression sign-off"
+  ],
+  "note": "Unauthenticated HTTP 401 verifies the auth boundary only. It does not prove the chatbot guardrails or domain response behavior."
+}
